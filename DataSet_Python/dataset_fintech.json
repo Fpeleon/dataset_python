@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "categoria": "Préstamos",
+    "pregunta_usuario": "¿Qué requisitos necesito para pedir un préstamo?",
+    "respuesta_esperada": "Para solicitar un préstamo necesitas ser mayor de edad, tener ingresos demostrables y contar con buen historial crediticio. Puedes hacer la solicitud desde nuestra app o página web."
+  },
+  {
+    "id": 2,
+    "categoria": "Seguridad",
+    "pregunta_usuario": "¿Qué hago si olvido la clave de mi tarjeta?",
+    "respuesta_esperada": "Si olvidaste la clave de tu tarjeta física, puedes restablecerla fácilmente desde nuestra app. Solo ingresa a la sección Tarjetas > Cambiar clave y sigue los pasos de verificación."
+  },
+  {
+    "id": 3,
+    "categoria": "Tarjeta de débito",
+    "pregunta_usuario": "¿Cobran por usar la tarjeta débito?",
+    "respuesta_esperada": "No, no cobramos por el uso regular de la tarjeta débito. Algunas operaciones específicas, como retiros en cajeros de otros bancos, pueden tener costo."
+  },
+  {
+    "id": 4,
+    "categoria": "Seguridad",
+    "pregunta_usuario": "¿Qué hago si pierdo mi tarjeta de crédito?",
+    "respuesta_esperada": "Puedes bloquearla inmediatamente desde la app en la sección de tarjetas, o comunicarte con nuestra línea de atención 24/7 para reportarla y solicitar una reposición."
+  },
+  {
+    "id": 5,
+    "categoria": "Tarjeta de crédito",
+    "pregunta_usuario": "¿Puedo hacer avances con mi tarjeta de crédito?",
+    "respuesta_esperada": "Sí, puedes realizar avances con tu tarjeta de crédito desde la app, cajeros automáticos o sucursales aliadas. Pueden aplicar costos y tasas de interés según tu producto."
+  }
+]
